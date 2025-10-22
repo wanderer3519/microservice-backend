@@ -1,0 +1,21 @@
+{
+  "generator-jhipster": {
+    "applicationIndex": 1,
+    "applicationType": "monolith",
+    "authenticationType": "jwt",
+    "baseName": "minimalBackend",
+    "buildTool": "maven",
+    "databaseType": "sql",
+    "devDatabaseType": "h2Disk",
+    "entities": ["Product"],
+    "jhipsterVersion": "8.11.0",
+    "jwtSecretKey": "NDFjZDgyNDM2MWM5M2IyOWRiOTgzYjI4NDVjMDJkOGJlN2UyZGExYTIzZTRkYTdkMjgzMzRmZDgyZTE0NTc0Y2QzZTA2MzgwNTg2ODIwZDBmODMxMzJjNDQ2OGE5MTkyMWIzOTk5ZGNlYmU5NWUwZGJkZmQwNjg5OTQ2MmZiNzQ=",
+    "languages": ["en"],
+    "lastLiquibaseTimestamp": 1761119697000,
+    "nativeLanguage": "en",
+    "packageName": "com.example.minimal.backend",
+    "prodDatabaseType": "postgresql",
+    "serverPort": "8081",
+    "skipClient": true
+  }
+}
